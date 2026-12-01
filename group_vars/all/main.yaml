@@ -35,9 +35,9 @@ redis_host: redis-{{ env }}.dewsecopai.online
 mysql_host: mysql-{{ env }}.dewsecopai.online
 rabbitmq_host: rabbitmq-{{ env }}.dewsecopai.online
 
-catalogue_host: catalogue.backend-alb-{{ env }}.{{ domain }}
-user_host: user.backend-alb-{{ env }}.{{ domain }}
-cart_host: cart.backend-alb-{{ env }}.{{ domain }}
-shipping_host: shipping.backend-alb-{{ env }}.{{ domain }}
-payment_host: payment.backend-alb-{{ env }}.{{ domain }}
+catalogue_host: catalogue.backend-alb-{{ env }}.dewsecopai.online
+user_host: user.backend-alb-{{ env }}.dewsecopai.online
+cart_host: cart.backend-alb-{{ env }}.dewsecopai.online
+shipping_host: shipping.backend-alb-{{ env }}.dewsecopai.online
+payment_host: payment.backend-alb-{{ env }}.dewsecopai.online
 # dispatch_host: dispatch.backend-alb-{{ env }}.{{ domain }}
